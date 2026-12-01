@@ -53,8 +53,9 @@ def test_one_port_serves_both_real_api_namespaces(tmp_path):
     try:
         with urlopen(base + '/') as response:
             html = response.read().decode()
-            assert 'ForceForge AI | Make bold ideas.' in html
-            assert 'href="/workspace"' in html
+            assert '<title>ForceForge AI' in html
+            assert 'id="intro"' in html
+            assert 'href="/workspace/"' in html
             assert 'id="integratedStudioFrame"' not in html
         with urlopen(base + '/workspace/') as response:
             html = response.read().decode()

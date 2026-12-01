@@ -554,3 +554,8 @@ Validation:
 Limits:
 - Full integration CI and user Mac/Safari/WebGL/Gmsh smoke testing must pass
   before merging. Numerical results are not structural safety certification.
+
+WORKSPACE v1.0 / LANDING v0.2 CONFLICT RESOLUTION — 2026-12-01
+Merged UI branch 245a573 into the English Agent review branch. Preserved the peer's Evidence in Motion homepage and original v0.1 archive; retained all current-case English Agent, ML evidence exports, and independent 2D/3D routes.
+Updated the existing real HTTP integration regression for the new homepage title, intro section and /workspace/ launch links. This synchronization does not change numerical solvers or merge the separate v1.1 engineering branch.
+Local checkout remains unchanged in the read-only environment. Validation for this synchronization is reported from GitHub CI, separately from historical local tests.

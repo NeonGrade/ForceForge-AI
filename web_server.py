@@ -411,7 +411,8 @@ STUDIO_API_BOOTSTRAP = r"""<script>
 def make_integrated_handler(studio_handler, studio_index: Path | None = None):
     """Compose independent, real 2D/3D solvers without altering their endpoints.
 
-    /                -> 2D Truss Workspace
+    /                -> Project landing page
+    /workspace/      -> 2D Truss Workspace
     /studio/         -> existing WebGL Spatial Studio
     /api/solve       -> 2D truss solver
     /api/3d/solve    -> 3D solid or modal solver
